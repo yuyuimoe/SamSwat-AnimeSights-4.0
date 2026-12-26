@@ -106,7 +106,7 @@ public class WeebItemService(
                 {
                     Ergonomics = item.Ergonomics,
                     CreditsPrice = item.Price,
-                    Prefab = new Prefab { Path = item.BundlePath },
+                    Prefab = new Prefab { Path = item.BundlePath, Rcid = "" },
                 },
                 Locales = new Dictionary<string, LocaleDetails>(), //Handled by WeebLocaleService
             };
